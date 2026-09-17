@@ -32,17 +32,13 @@
     </div>
   </div>
 
-  <!-- ===================== CUSTOM CURSOR ===================== -->
-  <div class="cursor-dot" id="cursorDot"></div>
-  <div class="cursor-ring" id="cursorRing"></div>
-
   <!-- ===================== SCROLL PROGRESS BAR ===================== -->
   <div class="scroll-progress" id="scrollProgress"></div>
 
   <!-- ===================== NAVIGATION ===================== -->
   <header class="navbar" id="navbar">
     <nav class="nav-container">
-      <a href="#home" class="logo">Nisha<span>.Rai</span></a>
+      <a href="#home" class="logo">Nisha Rai</a>
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#home" class="nav-link active-link">Home</a></li>
@@ -70,15 +66,6 @@
   <main>
     <!-- ===================== HERO SECTION ===================== -->
     <section class="hero" id="home">
-      <div class="hero-bg">
-        <span class="blob blob-1"></span>
-        <span class="blob blob-2"></span>
-        <span class="blob blob-3"></span>
-        <span class="sparkle sparkle-1">✦</span>
-        <span class="sparkle sparkle-2">✦</span>
-        <span class="sparkle sparkle-3">✦</span>
-      </div>
-
       <div class="hero-container">
         <div class="hero-text reveal">
           <p class="hero-greeting">Hello, I'm</p>
@@ -110,10 +97,6 @@
 
         <div class="hero-visual reveal">
           <div class="hero-image-frame">
-            <span class="frame-shape shape-1"></span>
-            <span class="frame-shape shape-2"></span>
-            <span class="frame-shape shape-3"></span>
-            
             <div class="hero-image-wrap">
               <div class="hero-image-placeholder">
                 <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
@@ -125,10 +108,6 @@
           </div>
         </div>
       </div>
-
-      <a href="#about" class="scroll-down" aria-label="Scroll down">
-        <span class="scroll-down-mouse"><span class="scroll-down-wheel"></span></span>
-      </a>
     </section>
 
     <!-- ===================== ABOUT SECTION ===================== -->
@@ -150,7 +129,7 @@
 
           <div class="about-stats">
             <div class="stat-card reveal">
-              <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+              <span class="stat-number" data-target="4">0</span><span class="stat-plus">+</span>
               <p class="stat-label">Projects</p>
             </div>
             <div class="stat-card reveal">
@@ -348,62 +327,70 @@
         <div class="projects-grid">
 
           <article class="project-card reveal">
-            <div class="project-image">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-            </div>
             <div class="project-body">
-              <span class="project-tech">Java</span>
-              <h3 class="project-title">Art Gallery Visitor Management System</h3>
+              <h3 class="project-title">Student Record Management System</h3>
               <p class="project-desc">
-                Developed a system to manage visitor records efficiently with an
-                easy-to-use interface and structured data handling.
+                A web-based student management system for managing student records,
+                academic information, and related administrative tasks.
               </p>
-              <div class="project-links">
-                <a href="#" class="project-link">Live Demo →</a>
-                <a href="#" class="project-link project-link-outline">GitHub</a>
+              <div class="project-techs">
+                <span class="tech-label">Technologies:</span>
+                <div class="project-tags">
+                  <span class="project-tag">Laravel</span>
+                  <span class="project-tag">PHP</span>
+                  <span class="project-tag">MySQL</span>
+                </div>
               </div>
             </div>
           </article>
 
           <article class="project-card reveal">
-            <div class="project-image">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 7h-7L11 5H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/></svg>
-            </div>
             <div class="project-body">
-              <span class="project-tech">Python</span>
+              <h3 class="project-title">Art Gallery Visitor Management System</h3>
+              <p class="project-desc">
+                Developed a system to manage visitor records efficiently with an
+                easy-to-use interface and structured data handling.
+              </p>
+              <div class="project-techs">
+                <span class="tech-label">Technologies:</span>
+                <div class="project-tags">
+                  <span class="project-tag">Java</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-body">
               <h3 class="project-title">Shoe Inventory Management System</h3>
               <p class="project-desc">
                 Desktop application for inventory management, billing, stock tracking,
                 and invoice generation.
               </p>
-              <div class="project-links">
-                <a href="#" class="project-link">Live Demo →</a>
-                <a href="#" class="project-link project-link-outline">GitHub</a>
+              <div class="project-techs">
+                <span class="tech-label">Technologies:</span>
+                <div class="project-tags">
+                  <span class="project-tag">Python</span>
+                </div>
               </div>
             </div>
           </article>
 
-          <article class="project-card project-card-featured reveal">
-            <span class="featured-badge">Featured</span>
-            <div class="project-image project-image-large">
-              <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-            </div>
+          <article class="project-card reveal">
             <div class="project-body">
               <h3 class="project-title">RTU Menstruation Tracker</h3>
-              <div class="project-tags">
-                <span class="project-tag">React.js</span>
-                <span class="project-tag">Django</span>
-                <span class="project-tag">Django REST Framework</span>
-                <span class="project-tag">MySQL</span>
-                <span class="project-tag">Google OAuth 2.0</span>
-              </div>
               <p class="project-desc">
                 Developed backend models, secure REST APIs, user authentication, cycle
                 prediction, and health tracking functionalities.
               </p>
-              <div class="project-links">
-                <a href="#" class="project-link">Live Demo →</a>
-                <a href="#" class="project-link project-link-outline">GitHub</a>
+              <div class="project-techs">
+                <span class="tech-label">Technologies:</span>
+                <div class="project-tags">
+                  <span class="project-tag">React.js</span>
+                  <span class="project-tag">Django</span>
+                  <span class="project-tag">Django REST Framework</span>
+                  <span class="project-tag">MySQL</span>
+                </div>
               </div>
             </div>
           </article>

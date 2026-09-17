@@ -19,40 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ---------------------------------------------------------
-     2. CUSTOM CURSOR
-     A dot that tracks instantly and a ring that eases behind it.
-  --------------------------------------------------------- */
-  const cursorDot = document.getElementById('cursorDot');
-  const cursorRing = document.getElementById('cursorRing');
-  const isTouchDevice = window.matchMedia('(hover: none), (pointer: coarse)').matches;
-
-  if (!isTouchDevice && cursorDot && cursorRing) {
-    let mouseX = 0, mouseY = 0;
-    let ringX = 0, ringY = 0;
-
-    window.addEventListener('mousemove', (e) => {
-      mouseX = e.clientX;
-      mouseY = e.clientY;
-      cursorDot.style.transform = `translate(${mouseX}px, ${mouseY}px) translate(-50%, -50%)`;
-    });
-
-    const animateRing = () => {
-      ringX += (mouseX - ringX) * 0.15;
-      ringY += (mouseY - ringY) * 0.15;
-      cursorRing.style.transform = `translate(${ringX}px, ${ringY}px) translate(-50%, -50%)`;
-      requestAnimationFrame(animateRing);
-    };
-    animateRing();
-
-    const interactiveEls = document.querySelectorAll('a, button, input, textarea, .skill-card, .project-card, .stat-card, .timeline-card, .badge, .cert-card');
-    interactiveEls.forEach((el) => {
-      el.addEventListener('mouseenter', () => cursorRing.classList.add('cursor-active'));
-      el.addEventListener('mouseleave', () => cursorRing.classList.remove('cursor-active'));
-    });
-  }
-
-  /* ---------------------------------------------------------
-     3. SCROLL PROGRESS BAR
+     2. SCROLL PROGRESS BAR
   --------------------------------------------------------- */
   const scrollProgress = document.getElementById('scrollProgress');
   const updateScrollProgress = () => {
@@ -63,7 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   /* ---------------------------------------------------------
-     4. STICKY NAVBAR + ACTIVE LINK HIGHLIGHT + BACK TO TOP
+     3. STICKY NAVBAR + ACTIVE LINK HIGHLIGHT + BACK TO TOP
   --------------------------------------------------------- */
   const navbar = document.getElementById('navbar');
   const backToTop = document.getElementById('backToTop');
@@ -109,7 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
   sections.forEach((section) => sectionObserver.observe(section));
 
   /* ---------------------------------------------------------
-     5. MOBILE NAVIGATION (HAMBURGER MENU)
+     4. MOBILE NAVIGATION (HAMBURGER MENU)
   --------------------------------------------------------- */
   const hamburger = document.getElementById('hamburger');
   const navLinksList = document.getElementById('navLinks');
@@ -127,7 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* ---------------------------------------------------------
-     6. DARK / LIGHT MODE TOGGLE
+     5. DARK / LIGHT MODE TOGGLE
      Preference is remembered in localStorage between visits.
   --------------------------------------------------------- */
   const themeToggle = document.getElementById('themeToggle');
@@ -148,7 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* ---------------------------------------------------------
-     7. TYPING ANIMATION (HERO ROLES)
+     6. TYPING ANIMATION (HERO ROLES)
   --------------------------------------------------------- */
   const roles = ['Frontend Developer', 'Computer Science Student'];
   const typedEl = document.getElementById('typedRole');
@@ -184,7 +151,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (typedEl) typeLoop();
 
   /* ---------------------------------------------------------
-     8. SCROLL REVEAL ANIMATIONS
+     7. SCROLL REVEAL ANIMATIONS
      Fades & lifts elements into view as the user scrolls.
   --------------------------------------------------------- */
   const revealEls = document.querySelectorAll('.reveal');
@@ -200,7 +167,7 @@ document.addEventListener('DOMContentLoaded', () => {
   revealEls.forEach((el) => revealObserver.observe(el));
 
   /* ---------------------------------------------------------
-     9. ANIMATED SKILL BARS
+     8. ANIMATED SKILL BARS
      Fills bars to their target width once visible.
   --------------------------------------------------------- */
   const skillBars = document.querySelectorAll('.skill-bar-fill');
@@ -217,7 +184,7 @@ document.addEventListener('DOMContentLoaded', () => {
   skillBars.forEach((bar) => skillObserver.observe(bar));
 
   /* ---------------------------------------------------------
-     10. ANIMATED COUNTERS (ABOUT STATS)
+     9. ANIMATED COUNTERS (ABOUT STATS)
   --------------------------------------------------------- */
   const counters = document.querySelectorAll('.stat-number');
   const counterObserver = new IntersectionObserver((entries) => {
@@ -243,7 +210,7 @@ document.addEventListener('DOMContentLoaded', () => {
   counters.forEach((counter) => counterObserver.observe(counter));
 
   /* ---------------------------------------------------------
-     11. RIPPLE EFFECT ON BUTTONS
+     10. RIPPLE EFFECT ON BUTTONS
   --------------------------------------------------------- */
   document.querySelectorAll('.ripple').forEach((btn) => {
     btn.addEventListener('click', function (e) {
@@ -264,7 +231,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* ---------------------------------------------------------
-     12. CONTACT FORM VALIDATION + SUBMIT
+     11. CONTACT FORM VALIDATION + SUBMIT
      No backend is connected — this simulates a successful send.
   --------------------------------------------------------- */
   const contactForm = document.getElementById('contactForm');
